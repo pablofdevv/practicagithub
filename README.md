@@ -1,32 +1,37 @@
-PARA ESTA PRACTICA HEMOS APRENDIDO A UNSAR UN REPOSITORIO USAR RAMAS Y  NOS HA AYUDADO A APRENDER COMO FUNCIONA EL GITHUB Y TAMBIEN HACER COMMITS.
-## Problemas y dudas
-NO SABIA COMO SALIR DE UNA CARPETA EN LA TERMINAL Y TABIEN COMO ABIR LA TERMINAL. durante la practica se me iban olvidando algunos comandoos como es el de cambiar de rama, merge, etc. 
+# Práctica de Git y GitHub
 
+Primer contacto con el flujo de trabajo de Git: repositorio, ramas, commits, merge y sincronización con GitHub.
 
-## Historial de la práctica
-01f7687 (HEAD -> main) Crear estructura inicial del proyecto
-f17a6be (HEAD -> feature/contacto) Añadir página de contacto
-01f7687 (origin/main, main) Crear estructura inicial del proyecto
-77ffec2 (HEAD -> main, origin/main, origin/HEAD) imagen logo
-f17a6be (origin/feature/contacto, feature/contacto) Añadir páginade contacto
+## Qué se hizo
+
+1. Crear el repositorio con una estructura inicial (`carpeta-1` a `carpeta-4`).
+2. Crear la rama `feature/contacto` y añadir una página de contacto (`contacto/contacto.html`).
+3. Subir la rama a GitHub con `git push`.
+4. Traer los cambios de `main` a la rama con `git merge main` (fast-forward).
+
+## Comandos practicados
+
+| Comando | Para qué sirve |
+|---|---|
+| `git switch <rama>` | Cambiar de rama |
+| `git commit` | Guardar una modificación con un mensaje |
+| `git merge` | Fusionar una rama en otra |
+| `git push` | Subir los cambios a GitHub |
+| `git pull` | Descargar los cambios y aplicarlos |
+| `git fetch` | Actualizar la información del remoto sin aplicar cambios |
+| `git log --oneline` | Ver el historial resumido |
+
+## Lo aprendido
+
+- Las ramas permiten trabajar en paralelo sin tocar `main`.
+- Los commits dejan constancia de cada modificación.
+- `fetch` solo actualiza la información; `pull` además aplica los cambios.
+- Un pull request se abre en GitHub, no con un comando de Git.
+
+## Historial
+
+```
+77ffec2 imagen logo
+f17a6be Añadir página de contacto
 01f7687 Crear estructura inicial del proyecto
-pablo@MacBook-Air-de-Pablo contacto % git switch feature/contacto
-M       README.md
-Switched to branch 'feature/contacto'
-Your branch is up to date with 'origin/feature/contacto'.
-pablo@MacBook-Air-de-Pablo contacto % git log --oneline
-f17a6be (HEAD -> feature/contacto, origin/feature/contacto) Añadir página de contacto
-01f7687 Crear estructura inicial del proyecto
-pablo@MacBook-Air-de-Pablo contacto % git merge main
-Updating f17a6be..77ffec2
-Fast-forward
- nexfrago-logo-perfil.jpg | Bin 0 -> 54240 bytes
- 1 file changed, 0 insertions(+), 0 deletions(-)
- create mode 100644 nexfrago-logo-perfil.jpg
-pablo@MacBook-Air-de-Pablo contacto % git log --oneline
-77ffec2 (HEAD -> feature/contacto, origin/main, origin/HEAD, main) imagen logo
-f17a6be (origin/feature/contacto) Añadir página de contacto
-01f7687 Crear estructura inicial del proyecto
-pablo@MacBook-Air-de-Pablo contacto % 
-## Observaciones: fetch me ha quedado claro que sirve para actualizar el repositorio, pero no para hacer un pull request, para eso se usa el comando pull request las ramas sirven para trabajar en paralelo comits para indicar las modificaciones merge para fusionar las ramas push para subir los cambios a la rama principal
-pull para descargar cambio 
+```
